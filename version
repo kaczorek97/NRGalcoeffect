@@ -1,1 +1,2 @@
-2.0.0
+2.0.1
+Fixed: the breathalyzer target option now requires the breathalyzer item.
